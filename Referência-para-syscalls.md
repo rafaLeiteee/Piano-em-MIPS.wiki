@@ -1,1 +1,0 @@
-https://courses.missouristate.edu/kenvollmar/mars/help/SyscallHelp.html
