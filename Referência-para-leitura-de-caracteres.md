@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/5065189/mips-with-mars-sim-how-to-read-a-value-from-a-keyboard-input-automatically-i
